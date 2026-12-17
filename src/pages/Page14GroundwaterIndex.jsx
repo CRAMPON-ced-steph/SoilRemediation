@@ -1,5 +1,6 @@
 import WorldMap from './WorldMap';
 
+import IMAGES from "../imagesBase64";
 // ==================== PAGE 14 - GROUNDWATER REMEDIATION TECHNOLOGIES ====================
 function Page14GroundwaterIndex({ onNavigate }) {
   const technologies = [
@@ -63,7 +64,7 @@ function Page14GroundwaterIndex({ onNavigate }) {
           <div className="flex flex-col items-center">
             <div className="w-full">
               <img 
-                src="/Images/P14cover.jpg" 
+                src={IMAGES["P14cover.jpg"]} 
                 alt="Simplified Pump & Treat scheme" 
                 className="w-full rounded-lg shadow-md"
                 style={{width: '50%', display: 'block', margin: '0 auto'}}

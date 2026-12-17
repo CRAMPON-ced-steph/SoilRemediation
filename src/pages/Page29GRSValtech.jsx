@@ -1,5 +1,6 @@
 import WorldMap from './WorldMap';
 
+import IMAGES from "../imagesBase64";
 // ==================== PAGE 29 - GRS VALTECH ====================
 function Page29GRSValtech({ onNavigate }) {
   const capabilities = [
@@ -107,7 +108,7 @@ function Page29GRSValtech({ onNavigate }) {
             <div className="bg-white rounded p-2 text-center h-40 flex flex-col justify-between border border-gray-300">
               <div className="bg-blue-900 text-white text-xs p-1 rounded">Stabilization / solidification</div>
               <img 
-                src="/Images/P29Stabilisation.jpg" 
+                src={IMAGES["P29Stabilisation.jpg"]} 
                 alt="Stabilization / solidification" 
                 className="flex-1 rounded my-1 object-cover w-full"
               />
@@ -116,7 +117,7 @@ function Page29GRSValtech({ onNavigate }) {
             {/* Physical and chemical treatment */}
             <div className="bg-white rounded p-2 text-center h-40 flex flex-col justify-between border border-gray-300">
               <img 
-                src="/Images/p29PCT.jpg" 
+                src={IMAGES["P29PCT.jpg"]} 
                 alt="Physical and chemical treatment" 
                 className="flex-1 rounded mb-1 object-cover w-full"
               />
@@ -127,7 +128,7 @@ function Page29GRSValtech({ onNavigate }) {
             <div className="bg-white rounded p-2 text-center h-40 flex flex-col justify-between border border-gray-300">
               <div className="bg-blue-900 text-white text-xs p-1 rounded">Thermal desorption</div>
               <img 
-                src="/Images/p29TDU.jpg" 
+                src={IMAGES["P29TDU-compressed.jpg"]} 
                 alt="Thermal desorption" 
                 className="flex-1 rounded my-1 object-cover w-full"
               />
@@ -145,7 +146,7 @@ function Page29GRSValtech({ onNavigate }) {
             <div className="bg-white rounded p-2 text-center h-40 flex flex-col justify-between border border-gray-300">
               <div className="bg-blue-900 text-white text-xs p-1 rounded">Biological treatment in a confined gallery under negative pressure</div>
               <img 
-                src="/Images/P29BIO.jpg" 
+                src={IMAGES["P29BIO.jpg"]} 
                 alt="Biological treatment" 
                 className="flex-1 rounded my-1 object-cover w-full"
               />
@@ -168,7 +169,7 @@ function Page29GRSValtech({ onNavigate }) {
             <div className="bg-white rounded p-2 text-center h-40 flex flex-col justify-between border border-gray-300">
               <div className="bg-blue-900 text-white text-xs p-1 rounded">Venting networks</div>
               <img 
-                src="/Images/P29VENTINGNETWORK.jpg" 
+                src={IMAGES["P29VENTINGNETWORK.jpg"]} 
                 alt="Venting networks" 
                 className="flex-1 rounded my-1 object-cover w-full"
               />
@@ -177,7 +178,7 @@ function Page29GRSValtech({ onNavigate }) {
             {/* Stripping towers */}
             <div className="bg-white rounded p-2 text-center h-40 flex flex-col justify-between border border-gray-300">
               <img 
-                src="/Images/P29STRIPPING.jpg" 
+                src={IMAGES["P29STRIPPING.jpg"]} 
                 alt="Stripping towers" 
                 className="flex-1 rounded mb-1 object-cover w-full"
               />
@@ -206,7 +207,7 @@ function Page29GRSValtech({ onNavigate }) {
             <div className="bg-white rounded p-2 text-center h-40 flex flex-col justify-between border border-gray-300">
               <div className="bg-blue-900 text-white text-xs p-1 rounded">Physical and chemical groundwater treatment</div>
               <img 
-                src="/Images/P29PCTWATER.jpg" 
+                src={IMAGES["P29PCTWATER.jpg"]} 
                 alt="Physical and chemical groundwater treatment" 
                 className="flex-1 rounded my-1 object-cover w-full"
               />
@@ -216,7 +217,7 @@ function Page29GRSValtech({ onNavigate }) {
             <div className="bg-white rounded p-2 text-center h-40 flex flex-col justify-between border border-gray-300">
               <div className="bg-blue-900 text-white text-xs p-1 rounded">Treatment modules using ion exchange resins</div>
               <img 
-                src="/Images/P29RESIN.jpg" 
+                src={IMAGES["P29RESIN.jpg"]} 
                 alt="Treatment modules using ion exchange resins" 
                 className="flex-1 rounded my-1 object-cover w-full"
               />

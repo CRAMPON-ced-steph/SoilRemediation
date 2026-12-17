@@ -1,5 +1,6 @@
 import WorldMap from './WorldMap';
 
+import IMAGES from "../imagesBase64";
 // ==================== PAGE 32 - VNS (VEOLIA NUCLEAR SOLUTIONS) ====================
 function Page32VNS({ onNavigate }) {
   const vitrificationFeatures = [
@@ -41,7 +42,7 @@ function Page32VNS({ onNavigate }) {
             <h4 className="font-bold text-sm text-gray-800 mb-2">In-Situ Treatment</h4>
             <p className="text-xs text-gray-600 mb-3">On-site in-place treatment for buried wastes in pits, trenches or shafts</p>
             <img 
-              src="/Images/P32insituTreatment.jpg" 
+              src={IMAGES["P32insituTreatment.jpg"]} 
               alt="In-Situ Treatment" 
               className="w-full h-32 object-cover rounded"
             />
@@ -53,7 +54,7 @@ function Page32VNS({ onNavigate }) {
             <h4 className="font-bold text-sm text-gray-800 mb-2">In-Container Treatment</h4>
             <p className="text-xs text-gray-600 mb-3">On or off-site treatment of packaged or bulk wastes (with or without reusable container)</p>
             <img 
-              src="/Images/P32incontainerTreatment.jpg" 
+              src={IMAGES["P32incontainerTreatment.jpg"]} 
               alt="In-Container Treatment" 
               className="w-full h-32 object-cover rounded"
             />
@@ -65,7 +66,7 @@ function Page32VNS({ onNavigate }) {
             <h4 className="font-bold text-sm text-gray-800 mb-2">In-Cell Treatment</h4>
             <p className="text-xs text-gray-600 mb-3">Large inexpensive and reusable cells</p>
             <img 
-              src="/Images/P32incellTreatment.jpg" 
+              src={IMAGES["P32incellTreatment.jpg"]} 
               alt="In-Cell Treatment" 
               className="w-full h-32 object-cover rounded"
             />
@@ -111,42 +112,42 @@ function Page32VNS({ onNavigate }) {
           <div className="grid grid-cols-3 md:grid-cols-6 gap-2">
             <div className="bg-white rounded border border-gray-300 h-24 overflow-hidden">
               <img 
-                src="/Images/P32S1.jpg" 
+                src={IMAGES["P32S1.jpg"]} 
                 alt="Sample 1" 
                 className="w-full h-full object-cover"
               />
             </div>
             <div className="bg-white rounded border border-gray-300 h-24 overflow-hidden">
               <img 
-                src="/Images/P32S2.jpg" 
+                src={IMAGES["P32S2.jpg"]} 
                 alt="Sample 2" 
                 className="w-full h-full object-cover"
               />
             </div>
             <div className="bg-white rounded border border-gray-300 h-24 overflow-hidden">
               <img 
-                src="/Images/P32S3.jpg" 
+                src={IMAGES["P32S3.jpg"]} 
                 alt="Sample 3" 
                 className="w-full h-full object-cover"
               />
             </div>
             <div className="bg-white rounded border border-gray-300 h-24 overflow-hidden">
               <img 
-                src="/Images/P32S4.jpg" 
+                src={IMAGES["P32S4.jpg"]} 
                 alt="Sample 4" 
                 className="w-full h-full object-cover"
               />
             </div>
             <div className="bg-white rounded border border-gray-300 h-24 overflow-hidden">
               <img 
-                src="/Images/P32S5.jpg" 
+                src={IMAGES["P32S5.jpg"]} 
                 alt="Sample 5" 
                 className="w-full h-full object-cover"
               />
             </div>
             <div className="bg-white rounded border border-gray-300 h-24 overflow-hidden">
               <img 
-                src="/Images/P32S6.jpg" 
+                src={IMAGES["P32S6.jpg"]} 
                 alt="Sample 6" 
                 className="w-full h-full object-cover"
               />
@@ -167,14 +168,14 @@ function Page32VNS({ onNavigate }) {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
           <div className="bg-white rounded-lg border border-gray-300 h-48 overflow-hidden">
             <img 
-              src="/Images/P32insituTreatmentsetup.jpg" 
+              src={IMAGES["P32insituTreatmentsetup.jpg"]} 
               alt="In-situ treatment setup" 
               className="w-full h-full object-cover"
             />
           </div>
           <div className="bg-white rounded-lg border border-gray-300 h-48 overflow-hidden">
             <img 
-              src="/Images/P32vitrifiedmassresult.jpg" 
+              src={IMAGES["P32vitrifiedmassresult.jpg"]} 
               alt="Vitrified mass result" 
               className="w-full h-full object-cover"
             />

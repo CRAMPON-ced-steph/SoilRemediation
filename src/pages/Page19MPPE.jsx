@@ -1,5 +1,6 @@
 import WorldMap from './WorldMap';
 
+import IMAGES from "../imagesBase64";
 // ==================== PAGE 19 - MPPE MACRO POROUS POLYMER EXTRACTION ====================
 function Page19MPPE({ onNavigate }) {
   const specs = [
@@ -85,7 +86,7 @@ function Page19MPPE({ onNavigate }) {
             {/* MPPE Process Image */}
             <div className="flex flex-col items-center">
               <img 
-                src="/Images/p19MPPE.jpg" 
+                src={IMAGES["p19MPPE.jpg"]} 
                 alt="MPPE Process" 
                 className="w-full max-w-md rounded-lg shadow-md"
               />

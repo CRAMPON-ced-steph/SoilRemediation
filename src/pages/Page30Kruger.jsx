@@ -1,5 +1,6 @@
 import WorldMap from './WorldMap';
 
+import IMAGES from "../imagesBase64";
 // ==================== PAGE 30 - KRÜGER ====================
 function Page30Kruger({ onNavigate }) {
   return (
@@ -26,7 +27,7 @@ function Page30Kruger({ onNavigate }) {
         {/* Image Gallery - Full width */}
         <div className="mb-6">
           <img 
-            src="/Images/P30kruger.jpg" 
+            src={IMAGES["P30kruger.jpg"]} 
             alt="Krüger remediation site and equipment" 
             className="w-full rounded-lg shadow-md"
           />

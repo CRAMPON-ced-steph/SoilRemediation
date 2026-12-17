@@ -1,5 +1,6 @@
 import WorldMap from './WorldMap';
 
+import IMAGES from "../imagesBase64";
 // ==================== PAGE 33 - APOLLOTECH ====================
 function Page33ApolloTech({ onNavigate }) {
   const pentagonElements = [
@@ -96,7 +97,7 @@ function Page33ApolloTech({ onNavigate }) {
         {/* Overview Image */}
         <div className="mb-8">
           <img 
-            src="/Images/p33overview.jpg" 
+            src={IMAGES["p33overview.jpg"]} 
             alt="ApolloTech Overview of Injection Evaluation and Implementation" 
             className="w-full rounded-lg shadow-md"
           />

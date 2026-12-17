@@ -1,5 +1,6 @@
 import WorldMap from './WorldMap';
 
+import IMAGES from "../imagesBase64";
 // ==================== PAGE 21 - ACTIVATED CARBON (SOIL GAS) ====================
 function Page21ActivatedCarbonSoilGas({ onNavigate }) {
   const specs = [
@@ -93,7 +94,7 @@ function Page21ActivatedCarbonSoilGas({ onNavigate }) {
             {/* Activated Carbon Image */}
             <div className="flex flex-col items-center">
               <img 
-                src="/Images/p17GAC.jpg" 
+                src={IMAGES["p17GAC.jpg"]} 
                 alt="Carbon adsorption principle" 
                 className="w-full max-w-md rounded-lg shadow-md"
               />

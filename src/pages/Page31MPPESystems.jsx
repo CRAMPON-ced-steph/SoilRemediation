@@ -1,5 +1,6 @@
 import WorldMap from './WorldMap';
 
+import IMAGES from "../imagesBase64";
 // ==================== PAGE 31 - MPPE SYSTEMS ====================
 function Page31MPPESystems({ onNavigate }) {
   return (
@@ -34,7 +35,7 @@ function Page31MPPESystems({ onNavigate }) {
         {/* MPPE Image */}
         <div className="mb-8">
           <img 
-            src="/Images/P31MPPE.jpg" 
+            src={IMAGES["P31MPPE.jpg"]} 
             alt="MPPE Systems groundwater remediation" 
             className="w-full rounded-lg shadow-md"
           />

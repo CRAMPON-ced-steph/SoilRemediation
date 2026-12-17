@@ -1,5 +1,6 @@
 import WorldMap from './WorldMap';
 
+import IMAGES from "../imagesBase64";
 // ==================== PAGE 26 - PFAS REMEDIATION ====================
 function Page26PFASRemediation({ onNavigate }) {
   const flotationData = [
@@ -34,7 +35,7 @@ function Page26PFASRemediation({ onNavigate }) {
             {/* PFAS Sources Diagram */}
             <div className="bg-gray-50 rounded-lg p-4 flex justify-center items-center">
               <img 
-                src="/Images/p26PFAS_sources.jpg" 
+                src={IMAGES["p26PFAS_sources.jpg"]} 
                 alt="PFAS sources diagram" 
                 className="w-1/2 rounded-lg"
               />
@@ -43,7 +44,7 @@ function Page26PFASRemediation({ onNavigate }) {
             {/* PFAS Molecule Structure */}
             <div className="bg-gray-50 rounded-lg p-4 flex justify-center items-center">
               <img 
-                src="/Images/p26PFAS_molecule.jpg" 
+                src={IMAGES["p26PFAS_molecule.jpg"]} 
                 alt="PFAS molecule structure" 
                 className="w-1/2 rounded-lg"
               />

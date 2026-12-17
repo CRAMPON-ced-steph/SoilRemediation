@@ -1,5 +1,6 @@
 import WorldMap from './WorldMap';
 
+import IMAGES from "../imagesBase64";
 // ==================== PAGE 18 - ION-EXCHANGE RESIN ====================
 function Page18IonExchangeResin({ onNavigate }) {
   const specs = [
@@ -78,7 +79,7 @@ function Page18IonExchangeResin({ onNavigate }) {
             {/* Ion Exchange Resin Image */}
             <div className="flex flex-col items-center">
               <img 
-                src="/Images/p18IX_resin.jpg" 
+                src={IMAGES["p18IX_resin.jpg"]} 
                 alt="Ion exchange resin unit" 
                 className="w-full max-w-md rounded-lg shadow-md"
               />

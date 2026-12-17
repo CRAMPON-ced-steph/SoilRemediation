@@ -1,5 +1,6 @@
 import WorldMap from './WorldMap';
 
+import IMAGES from "../imagesBase64";
 // ==================== PAGE 10 - SOIL VENTING ====================
 function Page10SoilVenting({ onNavigate }) {
   const specs = [
@@ -96,7 +97,7 @@ Maximum OPEX: System with supervision
           {/* SVE Image */}
           <div className="flex flex-col items-center mb-6">
             <img 
-              src="/Images/p10soilventing.jpg" 
+              src={IMAGES["p10soilventing.jpg"]} 
               alt="SVE principle" 
               className="w-full max-w-2xl rounded-lg shadow-md"
             />

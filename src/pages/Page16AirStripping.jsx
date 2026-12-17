@@ -1,5 +1,6 @@
 import WorldMap from './WorldMap';
 
+import IMAGES from "../imagesBase64";
 // ==================== PAGE 16 - AIR STRIPPING ====================
 function Page16AirStripping({ onNavigate }) {
   const specs = [
@@ -78,7 +79,7 @@ function Page16AirStripping({ onNavigate }) {
             {/* Air Stripping Image */}
             <div className="flex flex-col items-center">
               <img 
-                src="/Images/p16AirStripping.jpg" 
+                src={IMAGES["p16AirStripping.jpg"]} 
                 alt="Air Stripping principle" 
                 className="w-full max-w-md rounded-lg shadow-md"
               />

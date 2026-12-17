@@ -1,6 +1,7 @@
 // ==================== PAGE 6 - IN-SITU CHEMICAL OXIDATION ====================
 import WorldMap from './WorldMap';
 
+import IMAGES from "../imagesBase64";
 // ==================== PAGE 6 - IN-SITU CHEMICAL OXIDATION ====================
 function Page6ISCO({ onNavigate }) {
   const specs = [
@@ -96,7 +97,7 @@ of material of 60 months: 500 €/month
           {/* ISCO Image */}
           <div className="flex flex-col items-center mb-6">
             <img 
-              src="/Images/p6ISCO.jpg" 
+              src={IMAGES["p6ISCO.jpg"]} 
               alt="ISCO principle" 
               className="w-full max-w-2xl rounded-lg shadow-md"
             />

@@ -1,5 +1,6 @@
 import WorldMap from './WorldMap';
 
+import IMAGES from "../imagesBase64";
 // ==================== PAGE 9 - IN-SITU THERMAL CONDUCTIVE HEATING ====================
 function Page9TCH({ onNavigate }) {
   const specs = [
@@ -99,7 +100,7 @@ Activated carbon and Consumables
           {/* TCH Image */}
           <div className="flex flex-col items-center mb-6">
             <img 
-              src="/Images/p9TCH.jpg" 
+              src={IMAGES["p9TCH.jpg"]} 
               alt="TCH principle" 
               className="w-full max-w-2xl rounded-lg shadow-md"
             />

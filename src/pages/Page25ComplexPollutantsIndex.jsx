@@ -1,5 +1,6 @@
 import WorldMap from './WorldMap';
 
+import IMAGES from "../imagesBase64";
 // ==================== PAGE 25 - COMPLEX POLLUTANTS INDEX ====================
 function Page25ComplexPollutantsIndex({ onNavigate }) {
   const technologies = [
@@ -57,7 +58,7 @@ function Page25ComplexPollutantsIndex({ onNavigate }) {
           {/* Right - Icon illustration */}
           <div className="flex justify-center items-start">
             <img 
-              src="/Images/p25cover.jpg" 
+              src={IMAGES["p25cover.jpg"]} 
               alt="Complex Pollutants - PFAS, Mercury, Radiation" 
               className="w-48 h-auto rounded-lg shadow-md"
             />

@@ -1,5 +1,6 @@
 import WorldMap from './WorldMap';
 
+import IMAGES from "../imagesBase64";
 // ==================== PAGE 20 - SOIL GAS REMEDIATION TECHNOLOGIES ====================
 function Page20SoilGasIndex({ onNavigate }) {
   const technologies = [
@@ -56,7 +57,7 @@ function Page20SoilGasIndex({ onNavigate }) {
           <div className="flex flex-col items-center">
             <div className="w-full">
               <img 
-                src="/Images/p20cover_gas_vapor_treatment.jpg" 
+                src={IMAGES["p20cover_gas_vapor_treatment.jpg"]} 
                 alt="Soil Venting scheme" 
                 className="w-full rounded-lg shadow-md"
                 style={{width: '70%', display: 'block', margin: '0 auto'}}

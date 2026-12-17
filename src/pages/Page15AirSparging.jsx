@@ -1,5 +1,6 @@
 import WorldMap from './WorldMap';
 
+import IMAGES from "../imagesBase64";
 // ==================== PAGE 15 - AIR SPARGING ====================
 function Page15AirSparging({ onNavigate }) {
   const specs = [
@@ -100,7 +101,7 @@ Assumed duration: 12 months.`
             {/* Air Sparging Image */}
             <div className="flex flex-col items-center">
               <img 
-                src="/Images/p15AirSparging.jpg" 
+                src={IMAGES["p15AirSparging.jpg"]} 
                 alt="Air Sparging principle" 
                 className="w-full max-w-md rounded-lg shadow-md"
               />

@@ -1,5 +1,6 @@
 import WorldMap from './WorldMap';
 
+import IMAGES from "../imagesBase64";
 function Page2Biopile({ onNavigate }) {
   const specs = [
     { label: 'Abbreviation', value: 'None' },
@@ -107,7 +108,7 @@ Maximum OPEX: Basic system with supervision
             {/* Biopile Diagram */}
             <div className="bg-gray-50 p-4 rounded-lg">
               <img 
-                src="/Images/p1Biopile.jpg" 
+                src={IMAGES["p1Biopile.jpg"]} 
                 alt="Biopile principle diagram" 
                 className="w-full h-auto"
               />

@@ -1,5 +1,6 @@
 import WorldMap from './WorldMap';
 
+import IMAGES from "../imagesBase64";
 // ==================== PAGE 24 - PHOTOLYTIC AND PHOTOCATALYTIC OXIDATION ====================
 function Page24PhotolyticOxidation({ onNavigate }) {
   const specs = [
@@ -60,7 +61,7 @@ function Page24PhotolyticOxidation({ onNavigate }) {
             {/* Photocatalytic Oxidation Process Image */}
             <div className="flex flex-col items-center">
               <img 
-                src="/Images/p24photocatalytic-oxidation.jpg" 
+                src={IMAGES["p24photocatalytic-oxidation.jpg"]} 
                 alt="Photocatalytic oxidation process" 
                 className="w-full max-w-md rounded-lg shadow-md"
               />

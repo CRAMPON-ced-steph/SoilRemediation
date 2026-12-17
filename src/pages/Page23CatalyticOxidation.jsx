@@ -1,5 +1,6 @@
 import WorldMap from './WorldMap';
 
+import IMAGES from "../imagesBase64";
 // ==================== PAGE 23 - CATALYTIC OXIDATION ====================
 function Page23CatalyticOxidation({ onNavigate }) {
   const specs = [
@@ -72,7 +73,7 @@ function Page23CatalyticOxidation({ onNavigate }) {
             {/* Cat-Ox Reaction Image */}
             <div className="flex flex-col items-center">
               <img 
-                src="/Images/p23CatOx.jpg" 
+                src={IMAGES["p23CatOx.jpg"]} 
                 alt="General Cat-Ox reaction scheme" 
                 className="w-full max-w-md rounded-lg shadow-md"
               />

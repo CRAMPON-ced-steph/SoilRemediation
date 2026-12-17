@@ -2,6 +2,7 @@
 
 import WorldMap from './WorldMap';
 
+import IMAGES from "../imagesBase64";
 function Page8ITDU({ onNavigate }) {
   const specs = [
     { label: 'Abbreviation', value: 'ITDU' },
@@ -106,7 +107,7 @@ Excluding civil engineering and mob/demob costs`,
           {/* ITDU Image */}
           <div className="flex flex-col items-center mb-6">
             <img 
-              src="/Images/p8ITDU.jpg" 
+              src={IMAGES["p8ITDU.jpg"]} 
               alt="ITDU schematics" 
               className="w-full max-w-2xl rounded-lg shadow-md"
             />

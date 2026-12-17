@@ -1,6 +1,7 @@
 // ==================== PAGE 7 - IN-SITU STEAM ENHANCED EXTRACTION ====================
 import WorldMap from './WorldMap';
 
+import IMAGES from "../imagesBase64";
 function Page7SEE({ onNavigate }) {
   const specs = [
     { label: 'Abbreviation', value: 'ISTR, SEE' },
@@ -81,7 +82,7 @@ function Page7SEE({ onNavigate }) {
           {/* SEE Image */}
           <div className="flex flex-col items-center mb-6">
             <img 
-              src="/Images/p7SEE.jpg" 
+              src={IMAGES["p7SEE.jpg"]} 
               alt="SEE principle" 
               className="w-full max-w-2xl rounded-lg shadow-md"
             />

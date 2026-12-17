@@ -1,5 +1,6 @@
 import WorldMap from './WorldMap';
 
+import IMAGES from "../imagesBase64";
 // ==================== PAGE 12 - STABILISATION / SOLIDIFICATION ====================
 function Page12Stabilisation({ onNavigate }) {
   const specs = [
@@ -89,7 +90,7 @@ function Page12Stabilisation({ onNavigate }) {
             {/* Stabilisation/Solidification Image */}
             <div className="flex flex-col items-center">
               <img 
-                src="/Images/p12stabilisation_solidif.jpg" 
+                src={IMAGES["p12stabilisation_solidif.jpg"]} 
                 alt="Stabilisation/Solidification scheme" 
                 className="w-full max-w-md rounded-lg shadow-md"
               />

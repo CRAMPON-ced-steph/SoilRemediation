@@ -1,5 +1,6 @@
 import WorldMap from './WorldMap';
 
+import IMAGES from "../imagesBase64";
 function Page4GeoMelt({ onNavigate }) {
   const specs = [
     { label: 'Abbreviation', value: 'None' },
@@ -97,7 +98,7 @@ Including GC and engineering studies
           {/* GeoMelt Image */}
           <div className="flex flex-col items-center mb-4">
             <img 
-              src="/Images/p3GeoMelt.jpg" 
+              src={IMAGES["p3GeoMelt.jpg"]} 
               alt="GeoMelt vitrification principle" 
               className="w-full max-w-2xl rounded-lg shadow-md"
             />

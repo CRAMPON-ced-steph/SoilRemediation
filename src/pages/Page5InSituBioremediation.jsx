@@ -1,6 +1,7 @@
 import WorldMap from './WorldMap';
 
 
+import IMAGES from "../imagesBase64";
 // ==================== PAGE 5 - IN-SITU BIOREMEDIATION ====================
 function Page5InSituBioremediation({ onNavigate }) {
   const specs = [
@@ -113,7 +114,7 @@ Maximum OPEX: System with supervision
           {/* ISBR Image */}
           <div className="flex flex-col items-center mb-6">
             <img 
-              src="/Images/p5ISBR.jpg" 
+              src={IMAGES["p5ISBR.jpg"]} 
               alt="ISBR principle" 
               className="w-full max-w-2xl rounded-lg shadow-md"
             />

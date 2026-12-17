@@ -1,5 +1,6 @@
 import WorldMap from './WorldMap';
 
+import IMAGES from "../imagesBase64";
 function Page3DirectThermalDesorption({ onNavigate }) {
   const specs = [
     { label: 'Abbreviation', value: 'TDU' },
@@ -107,7 +108,7 @@ References based on internal`,
           {/* Process Diagram */}
           <div className="bg-gray-50 p-4 rounded-lg mb-4">
             <img 
-              src="/Images/p2TDU.jpg" 
+              src={IMAGES["p2TDU.jpg"]} 
               alt="Direct thermal desorption principle diagram" 
               className="w-full h-auto"
             />

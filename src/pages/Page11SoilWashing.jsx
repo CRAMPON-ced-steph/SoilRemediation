@@ -1,6 +1,7 @@
 import WorldMap from './WorldMap';
 
 
+import IMAGES from "../imagesBase64";
 // ==================== PAGE 11 - SOIL WASHING ====================
 function Page11SoilWashing({ onNavigate }) {
   const specs = [
@@ -105,7 +106,7 @@ Maximum OPEX considers 20% fine material and post-treatment by stabilization at 
           {/* Soil Washing Process Image */}
           <div className="flex flex-col items-center mb-6">
             <img 
-              src="/Images/p11soilwashing.jpg" 
+              src={IMAGES["p11soilwashing.jpg"]} 
               alt="Soil washing process" 
               className="w-full max-w-2xl rounded-lg shadow-md"
             />

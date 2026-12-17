@@ -1,5 +1,6 @@
 import WorldMap from './WorldMap';
 
+import IMAGES from "../imagesBase64";
 // ==================== PAGE 13 - AMENDMENT DELIVERY METHODS (INJECTION) ====================
 function Page13InjectionMethods({ onNavigate }) {
   const injectionMethods = [
@@ -77,7 +78,7 @@ function Page13InjectionMethods({ onNavigate }) {
             {/* DPI Image */}
             <div className="flex flex-col items-center">
               <img 
-                src="/Images/p13DPI.jpg" 
+                src={IMAGES["p13DPI.jpg"]} 
                 alt="DPI principle" 
                 className="w-full max-w-md rounded-lg shadow-md"
               />
@@ -119,7 +120,7 @@ function Page13InjectionMethods({ onNavigate }) {
             {/* HDPI Image */}
             <div className="flex flex-col items-center">
               <img 
-                src="/Images/p13HDPI.jpg" 
+                src={IMAGES["p13HDPI.jpg"]} 
                 alt="HDPI principle" 
                 className="w-full max-w-md rounded-lg shadow-md"
               />
@@ -154,7 +155,7 @@ function Page13InjectionMethods({ onNavigate }) {
           {/* HDDI Image */}
           <div className="flex flex-col items-center">
             <img 
-              src="/Images/p13HDDI.jpg" 
+              src={IMAGES["p13HDDI.jpg"]} 
               alt="HDDI principle" 
               className="w-full max-w-2xl rounded-lg shadow-md"
             />
@@ -195,7 +196,7 @@ function Page13InjectionMethods({ onNavigate }) {
             {/* JMI Image */}
             <div className="flex flex-col items-center">
               <img 
-                src="/Images/p13JMI.jpg" 
+                src={IMAGES["p13JMI.jpg"]} 
                 alt="JMI machinery" 
                 className="w-full max-w-md rounded-lg shadow-md"
                 style={{ transform: 'scale(0.5)' }}
@@ -235,7 +236,7 @@ function Page13InjectionMethods({ onNavigate }) {
             {/* SJIM Image */}
             <div className="flex flex-col items-center">
               <img 
-                src="/Images/p13SJIM.jpg" 
+                src={IMAGES["p13SJIM.jpg"]} 
                 alt="SJIM principle" 
                 className="w-full max-w-md rounded-lg shadow-md"
               />

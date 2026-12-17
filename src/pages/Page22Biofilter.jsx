@@ -1,5 +1,6 @@
 import WorldMap from './WorldMap';
 
+import IMAGES from "../imagesBase64";
 // ==================== PAGE 22 - BIOFILTER ====================
 function Page22Biofilter({ onNavigate }) {
   const specs = [
@@ -63,7 +64,7 @@ function Page22Biofilter({ onNavigate }) {
           {/* Biofilter Image */}
           <div className="flex flex-col items-center mb-4">
             <img 
-              src="/Images/p22Biofilter.jpg" 
+              src={IMAGES["p22Biofilter.jpg"]} 
               alt="Biofilter scheme" 
               className="w-full max-w-2xl rounded-lg shadow-md"
             />
